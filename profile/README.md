@@ -8,11 +8,13 @@
 
 <p align="center">
   <strong>The AI-powered portfolio tracker for Indian investors.</strong><br />
-  PPF, NPS, Stocks, Mutual Funds, US Stocks, and EPF — in one wealth dashboard.
+  Bank Account, Stocks, Mutual Funds, and Fixed Deposit — in one wealth dashboard.
 </p>
 
 <p align="center">
   <a href="https://invesh.io">Website</a> ·
+  <a href="https://app.invesh.io">Open App</a> ·
+  <a href="https://docs.invesh.io">Docs</a> ·
   <a href="https://invesh.io/artha">Artha AI</a> ·
   <a href="https://invesh.io/features">Features</a> ·
   <a href="https://invesh.io/pricing">Pricing</a>
@@ -23,29 +25,33 @@
 ## What is Invesh?
 
 Invesh is a wealth-tracking platform built for Indian investors who juggle
-multiple brokers, government schemes, and foreign holdings. Instead of logging
-into Zerodha, Groww, the NPS CRA, and the EPFO portal separately, you see
-every rupee of your net worth — and every transaction — in one place.
+multiple accounts, brokers, and deposits. See your net worth, P&amp;L, and
+activity in one place — with Artha to help import statements.
 
-- **7 investment types live**: PPF, NPS Tier 1, NPS Tier 2, Stocks, Mutual Funds, US Stocks, EPF.
-- **5 more coming soon**: FD, Gold, Silver, Land, Savings.
-- **Artha AI** — upload a broker contract note, CAMS statement, UAN passbook, or CSV and Artha extracts transactions automatically. Ask portfolio questions in plain English and get answers drawn from your own ledger.
+- **4 investment types live**: Bank Account, Stocks, Mutual Funds, Fixed Deposit.
+- **Coming soon**: PPF, NPS, US Stocks, EPF, Gold, Silver, Property, RD, and more.
+- **Artha AI** — upload statements, screenshots, or spreadsheets; review and approve before anything is written. Ask portfolio questions in plain English.
 - **Free while in preview.**
 
 ## Trackers
 
+**Live today**
 - [Portfolio tracker](https://invesh.io/portfolio-tracker)
 - [Stock portfolio tracker](https://invesh.io/stock-portfolio-tracker)
 - [Mutual fund tracker](https://invesh.io/mutual-fund-tracker)
+- [Artha — AI wealth assistant](https://invesh.io/artha)
+
+**Coming soon**
 - [PPF tracker](https://invesh.io/ppf-tracker)
 - [NPS tracker](https://invesh.io/nps-investment-tracker)
 - [EPF tracker](https://invesh.io/epf-tracker)
 - [US stock tracker](https://invesh.io/us-stock-tracker)
-- [Artha — AI wealth assistant](https://invesh.io/artha)
 
 ## Connect
 
 - Website: https://invesh.io
+- App: https://app.invesh.io
+- Docs: https://docs.invesh.io
 - X (Twitter): https://x.com/invesh_io
 - LinkedIn: https://www.linkedin.com/company/invesh
 - Instagram: https://www.instagram.com/invesh.io/
